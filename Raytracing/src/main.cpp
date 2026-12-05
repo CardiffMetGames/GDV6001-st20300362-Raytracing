@@ -455,19 +455,9 @@ void triangle_scene()
     render(cam, world);
 }
 
-void scene_test()
-{
-    // Scene Loop. Need game object and light factories
-
-    for (list<hittable*>::iterator it = 5; it != 10; it++)
-    {
-        world.add(it);
-    }
-}
-
 int main()
 {
-    switch (6)
+    switch (7)
     {
     case 1:  bouncing_spheres();  break;
     case 2:  checkered_spheres(); break;
@@ -478,7 +468,6 @@ int main()
     case 7: cornell_box(); break;
     case 8:  cornell_smoke(); break;
     case 9:  triangle_scene(); break;
-    case 10: scene_test() break;
     }
 
     return 0;
