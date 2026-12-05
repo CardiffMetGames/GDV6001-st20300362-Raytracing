@@ -457,7 +457,7 @@ void triangle_scene()
 
 int main()
 {
-    switch (7)
+    switch (5)
     {
     case 1:  bouncing_spheres();  break;
     case 2:  checkered_spheres(); break;
